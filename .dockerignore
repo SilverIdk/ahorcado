@@ -1,0 +1,13 @@
+.git
+.github
+.gitignore
+.idea
+.vscode
+*.iml
+.DS_Store
+target/
+puntuaciones.csv
+scripts/
+README.md
+checkstyle.xml
+spotbugs-exclude.xml
